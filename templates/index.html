@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Share</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body { height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card { width: 100%; max-width: 500px; padding: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+    <div class="card text-center bg-white">
+        <h1 class="mb-4"><i class="bi bi-hdd-network"></i> File Share</h1>
+        <div class="d-grid gap-3">
+            <a href="{{ url_for('upload_menu') }}" class="btn btn-primary btn-lg">
+                <i class="bi bi-upload"></i> Upload
+            </a>
+            <a href="{{ url_for('download_menu') }}" class="btn btn-success btn-lg">
+                <i class="bi bi-download"></i> Download
+            </a>
+        </div>
+    </div>
+</body>
+</html>

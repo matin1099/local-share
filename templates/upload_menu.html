@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Menu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body class="p-5 bg-light">
+    <div class="container" style="max-width: 600px;">
+        <h2 class="mb-4"><i class="bi bi-upload"></i> Upload</h2>
+        <a href="{{ url_for('index') }}" class="btn btn-secondary mb-4">Back</a>
+        
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card h-100 text-center p-4">
+                    <i class="bi bi-file-earmark-arrow-up display-4 text-primary mb-3"></i>
+                    <h4>Upload File</h4>
+                    <p class="text-muted">Upload individual files</p>
+                    <a href="{{ url_for('upload_file_page') }}" class="btn btn-primary">Select File</a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 text-center p-4">
+                    <i class="bi bi-folder-arrow-up display-4 text-warning mb-3"></i>
+                    <h4>Upload Folder</h4>
+                    <p class="text-muted">Upload entire folder with structure</p>
+                    <a href="{{ url_for('upload_folder_page') }}" class="btn btn-warning">Select Folder</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
